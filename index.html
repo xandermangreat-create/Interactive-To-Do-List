@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+    	<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Todo List</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    	<div id="idChoice">
+        	<h1>Login or Signup</h1>
+            <br/>
+            <button id="loginButton" href="#loginPage">Login</button>
+            <br/>
+            <button id="signupButton" href="#signupPage">Signup</button>
+            <script src="script.js"></script>
+        </div>
+    	
+    	<br/>
+        <div id="loginPage">
+        	<h2>Login</h2>
+            <form id="loginInfo">
+        		<textarea id="storedUsername" placeholder="Username..."></textarea>
+                <textarea id="storedPasswordHash" placeholder="Password..."></textarea>
+                <button type="submit" id="loginConfirm">Login</button>
+            </form>
+            <script src="data.php"></script>
+        </div>
+        
+        <br/>
+        <div id="signupPage">
+        	<h2>Signup</h2>
+            <form id="signupInfo">
+            	<textarea id="newUsername" placeholder="Username..."></textarea>
+                <textarea id="newPasswordHash" placeholder="Password..."></textarea>
+                <button type="submit" id="signupConfirm">Signup</button>
+            </form>
+            <script src="data.php"></script>
+        </div>
+        
+        <br/>
+        <div id="todoList">
+        	<textarea id="todoItem" placeholder="Action..."></textarea>
+            <button id="addTodo">Add</button>
+            <ul id="todos"></ul>
+            <script src="script.js"></script>
+        </div>
+    </body>
+</html>
